@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivanko</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <h1 class="brand-title">IvankoPlanner</h1>
+      <p class="brand-subline">Найкращий сайт для пошуку навчання та можливостей розвитку</p>
+      <p>Розумний каталог курсів і подій для швидкого навчання</p>
+    </div>
+    <div class="header-right">
+      <div class="hero-animation" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="orb orb-three"></span>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggleBtn" class="ghost-btn" type="button">🌙 Темна тема</button>
+        <button id="favoritesOnlyBtn" class="ghost-btn" type="button">Показати тільки обране</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Панель керування каталогом">
+      <label class="control">
+        <span>Пошук</span>
+        <input id="searchInput" type="text" placeholder="Назва, викладач або тег">
+      </label>
+
+      <label class="control">
+        <span>Категорія</span>
+        <select id="categoryFilter">
+          <option value="all">Всі</option>
+          <option value="course">Курси</option>
+          <option value="event">Події</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Рівень</span>
+        <select id="levelFilter">
+          <option value="all">Всі рівні</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Сортувати</span>
+        <select id="sortSelect">
+          <option value="dateAsc">За датою (спочатку найближчі)</option>
+          <option value="dateDesc">За датою (спочатку пізніші)</option>
+          <option value="titleAsc">За назвою (А-Я)</option>
+          <option value="titleDesc">За назвою (Я-А)</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="stats">
+      <p id="resultsCount">Знайдено: 0</p>
+      <p id="favoriteCount">В обраному: 0</p>
+      <p id="registrationCount">Зареєстровано: 0</p>
+    </section>
+
+    <section id="catalog" class="catalog" aria-live="polite"></section>
+  </main>
+
+  <dialog id="detailsDialog" class="details-dialog">
+    <article id="detailsContent"></article>
+    <form method="dialog">
+      <button class="close-btn">Закрити</button>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <p class="company-name">ТОВ "Іванько"</p>
+    <p class="legal-line">Офіційний освітній онлайн-каталог курсів та подій IvankoPlanner.</p>
+    <p class="legal-line">Усі права захищено. Матеріали, дизайн та контент захищені чинним законодавством України.</p>
+    <p class="legal-line">Використовуючи сайт, ви погоджуєтесь з умовами користування, політикою конфіденційності та правилами обробки персональних даних.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
